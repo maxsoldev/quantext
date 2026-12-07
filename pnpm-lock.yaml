@@ -202,11 +202,11 @@ importers:
   packages/web:
     dependencies:
       '@fontsource-variable/atkinson-hyperlegible-mono':
-        specifier: 5.3.0
-        version: 5.3.0
+        specifier: 5.3.1
+        version: 5.3.1
       '@fontsource-variable/atkinson-hyperlegible-next':
-        specifier: 5.3.0
-        version: 5.3.0
+        specifier: 5.3.1
+        version: 5.3.1
       '@quantext/shared':
         specifier: workspace:*
         version: link:../shared
@@ -301,11 +301,11 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@fontsource-variable/atkinson-hyperlegible-mono@5.3.0':
-    resolution: {integrity: sha512-0IbthhO18EEpLe69h+cmrsxCkl4yk80gMk+fAN3+9M5zQvoR1JlkzoJRR6U9/UXLYpVBGEXu+Md2LO8TIp30dw==}
+  '@fontsource-variable/atkinson-hyperlegible-mono@5.3.1':
+    resolution: {integrity: sha512-IH4JIbT3nCSfE59JmTNwR4WEixnvHmPDAWSO3v9hnamV4dn96418CjW1Y9YpaoqOH+TWZvbxxkaFflgfNlncCQ==}
 
-  '@fontsource-variable/atkinson-hyperlegible-next@5.3.0':
-    resolution: {integrity: sha512-UnLzNUy1RWoLDfydAatP4NaRm99X/WbQEph7q/PymJnCFIOOwKOx3pBmp5ys8trO0dM+CKGuJgeZP9fAR4mQpA==}
+  '@fontsource-variable/atkinson-hyperlegible-next@5.3.1':
+    resolution: {integrity: sha512-5WrRLGrLfPmNgLWayN2e5PF7VUk6UE9D1FhQ0QVWZJ4vvCyet5+4n0egqBYTtituEr6JGl/L3DUk2Rd11sl3uA==}
 
   '@jridgewell/resolve-uri@3.1.2':
     resolution: {integrity: sha512-bRISgCIjP20/tbWSPWMEi54QVPRZExkuD9lJL+UIxUKtwVJA8wW1Trb1jMs1RFXo1CBTNZ/5hpC9QvmKWdopKw==}
@@ -918,9 +918,9 @@ snapshots:
   '@biomejs/cli-win32-x64@2.6.8':
     optional: true
 
-  '@fontsource-variable/atkinson-hyperlegible-mono@5.3.0': {}
+  '@fontsource-variable/atkinson-hyperlegible-mono@5.3.1': {}
 
-  '@fontsource-variable/atkinson-hyperlegible-next@5.3.0': {}
+  '@fontsource-variable/atkinson-hyperlegible-next@5.3.1': {}
 
   '@jridgewell/resolve-uri@3.1.2': {}
 
